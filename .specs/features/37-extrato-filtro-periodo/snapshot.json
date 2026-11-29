@@ -1,0 +1,165 @@
+{
+  "issue": 37,
+  "feature": "extrato-filtro-periodo",
+  "branch": "esteira/37-extrato-filtro-periodo",
+  "featureDir": ".specs/features/37-extrato-filtro-periodo",
+  "pipelineVersion": "teste-f6-llm",
+  "profile": "sdd-full",
+  "createdAt": "2026-11-29T21:08:45.388Z",
+  "esteira": {
+    "$schema": "../schemas/esteira.config.schema.json",
+    "profile": "sdd-full",
+    "provider": "anthropic",
+    "models": {
+      "anthropic": {
+        "triage": "sonnet",
+        "planner": "opus",
+        "implementer": "sonnet",
+        "verifier": "opus"
+      },
+      "deepseek": {
+        "triage": "deepseek-v4-flash",
+        "planner": "deepseek-v4-flash",
+        "implementer": "deepseek-v4-flash",
+        "verifier": "deepseek-v4-flash"
+      }
+    },
+    "profiles": {
+      "sdd-full": {
+        "planner": [
+          {
+            "stage": "clarify",
+            "skill": "agentic-workflow:mobile-sdd-specify-auto",
+            "mode": "clarify",
+            "artifact": "questions.md",
+            "optional": false,
+            "gate": "if-blocking",
+            "raisesQuestions": true
+          },
+          {
+            "stage": "specify",
+            "skill": "agentic-workflow:mobile-sdd-specify-auto",
+            "mode": "specify",
+            "artifact": "spec.md",
+            "optional": false,
+            "gate": "always"
+          },
+          {
+            "stage": "design",
+            "skill": "agentic-workflow:mobile-sdd-design-auto",
+            "artifact": "design.md",
+            "optional": true,
+            "gate": "always",
+            "raisesQuestions": true
+          },
+          {
+            "stage": "tasks",
+            "skill": "agentic-workflow:mobile-sdd-tasks-auto",
+            "artifact": "tasks.md",
+            "optional": true,
+            "gate": "always",
+            "raisesQuestions": true
+          }
+        ],
+        "implementer": {
+          "skill": "agentic-workflow:mobile-sdd-implement-auto",
+          "gate": "always"
+        },
+        "verifier": {
+          "skill": "agentic-workflow:mobile-sdd-validate-auto",
+          "report": "validation.md",
+          "verdictAdapter": "adapters/sdd-full-verdict"
+        },
+        "criteria": {
+          "source": "spec.md",
+          "idPattern": "AC-\\d+"
+        },
+        "triage": {
+          "criteria": [
+            "Módulos afetados",
+            "Telas novas",
+            "Integração nova (API)",
+            "Decisão arquitetural"
+          ]
+        },
+        "attachmentsDir": "capturas",
+        "prepare": [
+          {
+            "when": "figma",
+            "skill": "agentic-workflow:mobile-figma-context-auto",
+            "stages": [
+              "clarify"
+            ]
+          }
+        ],
+        "hooks": {
+          "postVerify": null,
+          "prePublish": null
+        }
+      }
+    },
+    "allowedSkills": {
+      "triage": [],
+      "planner": [
+        "agentic-workflow:mobile-figma-context-auto",
+        "mobile-development-kit:mobile-bbds-components-inventory",
+        "mobile-development-kit:mobile-bbds-components-advisor",
+        "mobile-development-kit:mobile-coding",
+        "mobile-development-kit:mobile-api-mocking"
+      ],
+      "implementer": [
+        "mobile-development-kit:mobile-coding",
+        "mobile-development-kit:mobile-testing",
+        "mobile-development-kit:mobile-api-mocking",
+        "mobile-development-kit:mobile-bbds-screen",
+        "mobile-development-kit:mobile-bbds-components-inventory",
+        "mobile-development-kit:mobile-bbds-components-advisor"
+      ],
+      "verifier": [
+        "mobile-development-kit:mobile-coding",
+        "mobile-development-kit:mobile-testing"
+      ]
+    },
+    "implementer": {
+      "parallel": false
+    },
+    "gates": {
+      "maxRequestChanges": 3
+    },
+    "merge": {
+      "artifact": "squash",
+      "build": "merge",
+      "final": "repo-policy"
+    },
+    "budget": {
+      "warnTokensPerStage": null,
+      "warnMinutesPerStage": null
+    },
+    "appRoot": ".",
+    "verifier": {
+      "verdict": "verdict.json"
+    },
+    "loop": {
+      "maxAttempts": 3,
+      "infraRetries": 2
+    },
+    "runner": {
+      "timeoutMinutes": 100
+    },
+    "env": {
+      "device": false,
+      "vision": false,
+      "figma": "rest"
+    },
+    "network": {
+      "allow": []
+    }
+  },
+  "app": {
+    "gates": {
+      "commands": {
+        "test": "npm test"
+      }
+    }
+  }
+}
