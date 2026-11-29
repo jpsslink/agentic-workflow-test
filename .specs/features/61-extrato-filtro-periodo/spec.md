@@ -113,26 +113,26 @@ Hoje o cliente precisa rolar o extrato inteiro para achar uma compra específica
 
 | Requirement ID | Story | Premissa | Status |
 | --- | --- | --- | --- |
-| AC-01 | P1 | Q3, Q8 | Pending |
-| AC-02 | P1 | - | Implementing |
-| AC-03 | P1 | Q7 | Pending |
-| AC-04 | P1 | - | Pending |
-| AC-05 | P1 | Q2, Q8 | Pending |
-| AC-06 | P1 | Q1, Q2 | Pending |
-| AC-07 | P1 | Q1 | Pending |
-| AC-08 | P1 | Q6 | Pending |
-| AC-09 | P1 | Q1 | Pending |
-| AC-10 | P1 | Q1 | Pending |
-| AC-11 | P2 | Q4 | Pending |
-| AC-12 | P2 | Q4 | Pending |
-| AC-13 | P2 | Q4 | Pending |
-| AC-14 | P1 | Q3 | Pending |
-| AC-15 | P1 | Q9 | Pending |
-| AC-16 | P1 | Q9 | Pending |
-| AC-17 | P1 | Q2, Q8 | Pending |
-| AC-18 | P1 | Q5 | Pending |
-| AC-19 | P1 | Q5 | Pending |
-| AC-20 | P1 | Q10 | Pending |
+| AC-01 | P1 | Q3, Q8 | Verified |
+| AC-02 | P1 | - | Verified |
+| AC-03 | P1 | Q7 | Verified |
+| AC-04 | P1 | - | Verified |
+| AC-05 | P1 | Q2, Q8 | Verified |
+| AC-06 | P1 | Q1, Q2 | Verified |
+| AC-07 | P1 | Q1 | Verified |
+| AC-08 | P1 | Q6 | Verified |
+| AC-09 | P1 | Q1 | Verified |
+| AC-10 | P1 | Q1 | Verified |
+| AC-11 | P2 | Q4 | Verified |
+| AC-12 | P2 | Q4 | Verified |
+| AC-13 | P2 | Q4 | Verified |
+| AC-14 | P1 | Q3 | Verified |
+| AC-15 | P1 | Q9 | Verified |
+| AC-16 | P1 | Q9 | Verified |
+| AC-17 | P1 | Q2, Q8 | Verified |
+| AC-18 | P1 | Q5 | Verified |
+| AC-19 | P1 | Q5 | Verified |
+| AC-20 | P1 | Q10 | Verified |
 
 **Status:** Pending → In Design → In Tasks → Implementing → Verified
 
