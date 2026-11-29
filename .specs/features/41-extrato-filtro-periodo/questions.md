@@ -7,4 +7,4 @@
 - **Contexto:** contexto
 - **Opções:** A) uma; B) outra
 - **Resposta recomendada:** A - padrão
-- **Resposta:**
+- **Resposta:** A
