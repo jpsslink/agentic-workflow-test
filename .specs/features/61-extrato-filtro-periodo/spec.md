@@ -114,7 +114,7 @@ Hoje o cliente precisa rolar o extrato inteiro para achar uma compra específica
 | Requirement ID | Story | Premissa | Status |
 | --- | --- | --- | --- |
 | AC-01 | P1 | Q3, Q8 | Pending |
-| AC-02 | P1 | - | Pending |
+| AC-02 | P1 | - | Implementing |
 | AC-03 | P1 | Q7 | Pending |
 | AC-04 | P1 | - | Pending |
 | AC-05 | P1 | Q2, Q8 | Pending |

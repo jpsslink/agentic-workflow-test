@@ -249,7 +249,7 @@ Execução sequencial: T7, T8, T9. `T2`, `T3`, `T4` e `T6` são dependências de
 
 **Done when**:
 
-- [ ] Entrada fora de ordem sai com `data` decrescente (AC-02)
+- [x] Entrada fora de ordem sai com `data` decrescente (AC-02)
 - [x] Três lançamentos da mesma data saem na ordem relativa da entrada (AC-03)
 - [x] Com array e itens congelados por `Object.freeze`, a chamada não lança erro e a entrada é igual (`toEqual`) a uma cópia profunda feita antes (AC-04)
 - [x] `filtrarPorPeriodo(listarLancamentos(), { inicio: '2026-11-01', fim: '2026-11-30' })` devolve Mercado (`2026-11-20`) e depois Farmácia (`2026-11-05`), sem Salário (critério de sucesso da spec)
