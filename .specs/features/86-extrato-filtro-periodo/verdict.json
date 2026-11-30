@@ -5,140 +5,146 @@
       "id": "AC-01",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/filtroPeriodo.test.ts:7",
+        "src/extrato/filtroPeriodo.ts:6"
       ]
     },
     {
       "id": "AC-02",
-      "result": "pass",
-      "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
-      ]
+      "result": "fail",
+      "reason": "`filtrarPorPeriodo` não ordena mais: entrada `['2026-11-05','2026-11-20','2026-11-10']` sai `['2026-11-05','2026-11-20','2026-11-10']` (probe em cópia descartável). Os testes que ainda conferem ordem usam entrada já decrescente e não detectam a falta do sort"
     },
     {
       "id": "AC-03",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/filtroPeriodo.test.ts:38"
       ]
     },
     {
       "id": "AC-04",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/filtroPeriodo.test.ts:46"
       ]
     },
     {
       "id": "AC-05",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:20",
+        "src/extrato/__tests__/periodo.test.ts:43"
       ]
     },
     {
       "id": "AC-06",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:33"
       ]
     },
     {
       "id": "AC-07",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:39",
+        "src/extrato/__tests__/estadoExtrato.test.ts:61"
       ]
     },
     {
       "id": "AC-08",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:45",
+        "src/extrato/__tests__/estadoExtrato.test.ts:69",
+        "src/extrato/__tests__/estadoExtrato.test.ts:14"
       ]
     },
     {
       "id": "AC-09",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:76"
       ]
     },
     {
       "id": "AC-10",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:51"
       ]
     },
     {
       "id": "AC-11",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:114",
+        "src/extrato/__tests__/estadoExtrato.test.ts:15"
       ]
     },
     {
       "id": "AC-12",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:120",
+        "src/extrato/__tests__/estadoExtrato.test.ts:129"
       ]
     },
     {
       "id": "AC-13",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:136"
       ]
     },
     {
       "id": "AC-14",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/filtroPeriodo.test.ts:13"
       ]
     },
     {
       "id": "AC-15",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/filtroPeriodo.test.ts:20"
       ]
     },
     {
       "id": "AC-16",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/filtroPeriodo.test.ts:24"
       ]
     },
     {
       "id": "AC-17",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:28",
+        "src/extrato/__tests__/periodo.test.ts:47"
       ]
     },
     {
       "id": "AC-18",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:83"
       ]
     },
     {
       "id": "AC-19",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:89"
       ]
     },
     {
       "id": "AC-20",
       "result": "pass",
       "evidence": [
-        "src/extrato/filtroPeriodo.ts:1"
+        "src/extrato/__tests__/estadoExtrato.test.ts:95"
       ]
     }
   ],
@@ -153,7 +159,7 @@
       "result": "pass",
       "exit": 0,
       "command": "npm test",
-      "output": "\n> test\n> jest\n\nPASS src/extrato/__tests__/lancamentos.test.ts\nPASS src/extrato/__tests__/periodo.test.ts\nPASS src/extrato/__tests__/filtroPeriodo.test.ts\nPASS src/extrato/__tests__/estadoExtrato.test.ts\n\nTest Suites: 4 passed, 4 total\nTests:       46 passed, 46 total\nSnapshots:   0 total\nTime:        0.73 s\nRan all test suites.\n"
+      "output": "\n> test\n> jest\n\nPASS src/extrato/__tests__/filtroPeriodo.test.ts\nPASS src/extrato/__tests__/estadoExtrato.test.ts\nPASS src/extrato/__tests__/periodo.test.ts\nPASS src/extrato/__tests__/lancamentos.test.ts\n\nTest Suites: 4 passed, 4 total\nTests:       45 passed, 45 total\nSnapshots:   0 total\nTime:        0.386 s, estimated 1 s\nRan all test suites.\n"
     },
     "rules": {
       "result": "pass",
@@ -161,8 +167,8 @@
     },
     "sensor": {
       "result": "pass",
-      "killed": 2,
-      "total": 2
+      "killed": 6,
+      "total": 6
     }
   }
 }
