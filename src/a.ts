@@ -1,0 +1,10 @@
+export const linha1 = 1;
+export const linha2 = 2;
+export const linha3 = 3;
+export const linha4 = 4;
+export const linha5 = 5;
+export const linha6 = 6;
+export const linha7 = 7;
+export const linha8 = 8;
+export const linha9 = 9;
+export const linha10 = 10;
