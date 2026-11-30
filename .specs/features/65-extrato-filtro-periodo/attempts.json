@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "attempts": [
+    {
+      "n": 1,
+      "loop": 1,
+      "outcome": "pass",
+      "sessionId": "4f14937a-24aa-47fd-85f1-a28794b4d6a4",
+      "gaps": [],
+      "failedCriteria": [],
+      "failedChecks": [],
+      "passedCriteria": [
+        "AC-01",
+        "AC-02"
+      ],
+      "regression": [],
+      "testCount": 1,
+      "discarded": [],
+      "at": "2026-11-30T00:00:45.622Z"
+    }
+  ],
+  "resets": []
+}
