@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "criteria": [
+    {
+      "id": "AC-01",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-02",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-03",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-04",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-05",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-06",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-07",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-08",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-09",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-10",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-11",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-12",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-13",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-14",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-15",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-16",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-17",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-18",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-19",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    },
+    {
+      "id": "AC-20",
+      "result": "pass",
+      "evidence": [
+        "src/extrato/filtroPeriodo.ts:1"
+      ]
+    }
+  ],
+  "checks": {
+    "build": {
+      "result": "skipped"
+    },
+    "lint": {
+      "result": "skipped"
+    },
+    "test": {
+      "result": "pass",
+      "exit": 0,
+      "command": "npm test",
+      "output": "\n> test\n> jest\n\nPASS src/extrato/__tests__/lancamentos.test.ts\nPASS src/extrato/__tests__/periodo.test.ts\nPASS src/extrato/__tests__/filtroPeriodo.test.ts\nPASS src/extrato/__tests__/estadoExtrato.test.ts\n\nTest Suites: 4 passed, 4 total\nTests:       46 passed, 46 total\nSnapshots:   0 total\nTime:        0.73 s\nRan all test suites.\n"
+    },
+    "rules": {
+      "result": "pass",
+      "newViolations": []
+    },
+    "sensor": {
+      "result": "pass",
+      "killed": 2,
+      "total": 2
+    }
+  }
+}
