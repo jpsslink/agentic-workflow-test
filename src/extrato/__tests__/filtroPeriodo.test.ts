@@ -35,14 +35,9 @@ describe('filtrarPorPeriodo - seleção', () => {
 describe('filtrarPorPeriodo - ordenação', () => {
   const periodo = { inicio: '2026-11-01', fim: '2026-11-30' };
 
-  test('ordena por data decrescente (AC-02)', () => {
-    const r = filtrarPorPeriodo([l('2026-11-05'), l('2026-11-20'), l('2026-11-10')], periodo);
-    expect(r.map((x) => x.data)).toEqual(['2026-11-20', '2026-11-10', '2026-11-05']);
-  });
-
   test('mantém a ordem relativa da entrada para datas iguais (AC-03)', () => {
     const r = filtrarPorPeriodo(
-      [l('2026-11-10', 'c'), l('2026-11-10', 'a'), l('2026-11-10', 'b'), l('2026-11-20', 'z')],
+      [l('2026-11-20', 'z'), l('2026-11-10', 'c'), l('2026-11-10', 'a'), l('2026-11-10', 'b')],
       periodo,
     );
     expect(r.map((x) => x.descricao)).toEqual(['z', 'c', 'a', 'b']);

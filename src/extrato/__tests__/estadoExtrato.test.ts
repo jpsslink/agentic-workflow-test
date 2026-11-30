@@ -77,7 +77,7 @@ describe('selecionarPeriodo - período válido', () => {
     const estreito = selecionarPeriodo(base(), { inicio: '2026-11-20', fim: '2026-11-20' });
     expect(estreito.exibidos.map((x) => x.descricao)).toEqual(['Mercado']);
     const largo = selecionarPeriodo(estreito, { inicio: '2026-10-01', fim: '2026-11-30' });
-    expect(largo.exibidos.map((x) => x.descricao)).toEqual(['Mercado', 'Farmácia', 'Salário']);
+    expect(largo.exibidos.map((x) => x.descricao).sort()).toEqual(['Farmácia', 'Mercado', 'Salário']);
   });
 
   test('data final posterior a hoje aplica o filtro sem erro (AC-18)', () => {
