@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "criteria": [
+    {
+      "id": "AC-01",
+      "result": "pass",
+      "evidence": [
+        "src/a.ts:1"
+      ]
+    },
+    {
+      "id": "AC-02",
+      "result": "pass",
+      "evidence": [
+        "src/a.ts:1"
+      ]
+    }
+  ],
+  "checks": {
+    "build": {
+      "result": "skipped"
+    },
+    "lint": {
+      "result": "skipped"
+    },
+    "test": {
+      "result": "pass",
+      "exit": 0,
+      "command": "npm test",
+      "output": "\n> test\n> echo 'Tests: 1 passed, 1 total'\n\nTests: 1 passed, 1 total\n"
+    },
+    "rules": {
+      "result": "pass",
+      "newViolations": []
+    },
+    "sensor": {
+      "result": "pass",
+      "killed": 2,
+      "total": 2
+    }
+  }
+}
